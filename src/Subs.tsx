@@ -2,11 +2,11 @@ import React from 'react';
 import {SANS, eased, ramp} from './theme';
 
 const SUBS = [
-	{text: '在这项长链路的测试里边', in: -10, out: 54},
-	{text: 'K3拿了42分', in: 54, out: 98},
-	{text: '比Fable 5的35分高出了7分', in: 98, out: 152},
+	{text: '在这次快充大对决里边', in: -10, out: 54},
+	{text: 'Aurora X1只要38.5分钟', in: 54, out: 98},
+	{text: '比Nova S2的52分钟快了13分半', in: 98, out: 152},
 	{text: '也就是说', in: 152, out: 176},
-	{text: 'K3赢的不只是页面做的好不好看', in: 176, out: 260},
+	{text: '它赢的不只是充电够不够快', in: 176, out: 260},
 ];
 
 export const Subs: React.FC<{f: number}> = ({f}) => (

@@ -2,9 +2,9 @@ import React from 'react';
 import {COLORS, SERIF, UI, eased, ramp} from './theme';
 
 const ROWS = [
-	{label: 'Kimi K3', score: '42.0', weight: 700, at: 56, hl: true},
-	{label: 'Fable 5', score: '35.0', weight: 700, at: 70, hl: true},
-	{label: 'GPT-5.6Sol', score: '39.0', weight: 500, at: 84, hl: false},
+	{label: 'Aurora X1', score: '38.5', weight: 700, at: 56, hl: true},
+	{label: 'Nova S2', score: '52.0', weight: 700, at: 70, hl: true},
+	{label: 'Pulse M3', score: '45.0', weight: 500, at: 84, hl: false},
 ];
 
 const ROW_H = 152;
@@ -51,7 +51,7 @@ export const Table: React.FC<{f: number}> = ({f}) => {
 					transform: `translateY(${(1 - headIn) * 18}px)`,
 				}}
 			>
-				SWE Marathon长链路测试
+				Charge Battle快充大对决
 			</div>
 			{ROWS.map(
 				(r, i) =>

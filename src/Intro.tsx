@@ -2,11 +2,11 @@ import React from 'react';
 import {COLORS, SERIF, SCRIPT, eased, lerp, ramp} from './theme';
 
 const CHARS = [
-	{ch: '长', dx: -30, dy: -72, rot: -2},
-	{ch: '链', dx: 8, dy: 28, rot: 1.5},
-	{ch: '路', dx: 20, dy: 44, rot: 2.5},
-	{ch: '测', dx: 36, dy: 6, rot: -1},
-	{ch: '试', dx: 46, dy: -4, rot: -3},
+	{ch: '快', dx: -30, dy: -72, rot: -2},
+	{ch: '充', dx: 8, dy: 28, rot: 1.5},
+	{ch: '大', dx: 20, dy: 44, rot: 2.5},
+	{ch: '对', dx: 36, dy: 6, rot: -1},
+	{ch: '决', dx: 46, dy: -4, rot: -3},
 ];
 
 export const Intro: React.FC<{f: number}> = ({f}) => {
@@ -77,7 +77,7 @@ export const Intro: React.FC<{f: number}> = ({f}) => {
 					whiteSpace: 'nowrap',
 				}}
 			>
-				Long link testing
+				Charging showdown
 			</div>
 			<div
 				style={{
